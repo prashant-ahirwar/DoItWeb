@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>DoIt</title>
+	<meta name="description" content="DoIt is a simple, fast task tracking app for Windows — offline and free." />
+	<link rel="icon" type="image/x-icon" href="assets/doit_logo.png" />
+	<!-- Cascadia Mono from Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:wght@300;400;500;600;700&display=swap"
+		rel="stylesheet" />
+
+	<link rel="icon" href="assets/github.ico" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<!-- Navbar -->
+	<header class="site-header" role="banner">
+		<nav class="nav" aria-label="Primary">
+			<a class="brand" href="#top" aria-label="DoIt home">
+				<img class="brand__logo" src="assets/doit_logo.png" alt="DoIt" width="28" height="28" />
+				<span class="brand__title">DoIt</span>
+			</a>
+			<a class="nav__icon" href="https://github.com/prashant-ahirwar/DoIt" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+				<img src="assets/github.png" alt="GitHub" width="48" height="48" />
+			</a>
+		</nav>
+	</header>
+
+	<main id="main">
+		<!-- Hero -->
+		<section class="hero" id="top" aria-label="DoIt hero">
+			<div class="container hero__grid">
+				<div class="hero__copy">
+					<div class="hero__titleRow">
+						<img class="hero__logo" src="assets/doit_logo.png" alt="DoIt logo" width="44" height="44" />
+						<h1 class="hero__title">DoIt</h1>
+					</div>
+					<p class="hero__subtitle">Simple, fast task tracking—without distractions.</p>
+					<div class="hero__cta">
+						<a class="btn btn--primary" id="downloadBtn" href="download/DoIt-Setup.exe" download>
+							Download for Windows
+						</a>
+						<p class="hero__note">Windows 10/11 &bull; Offline &bull; Free</p>
+					</div>
+				</div>
+
+				<div class="hero__media" aria-label="App preview">
+					<figure class="preview">
+						<img src="assets/preview.png" alt="DoIt app preview" loading="lazy" />
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- Features -->
+		<section class="features" aria-label="Features">
+			<div class="container">
+				<h2 class="sectionTitle">Features</h2>
+				<p class="sectionSubtitle">Everything you need to keep moving—nothing you don't.</p>
+				<div class="features__grid">
+					<article class="featureCard">
+						<img class="featureCard__icon" src="assets/add.png" alt="Quick add" />
+						<p class="featureCard__text"><strong>Quick Add</strong> — Create tasks in seconds with a clean
+							workflow</p>
+					</article>
+					<article class="featureCard">
+						<img class="featureCard__icon" src="assets/rocket.png" alt="Priority focus" />
+						<p class="featureCard__text"><strong>Priority Focus</strong> — Filter by High / Medium / Low and
+							stay on track</p>
+					</article>
+					<article class="featureCard">
+						<img class="featureCard__icon" src="assets/desktop.png" alt="Clean layout" />
+						<p class="featureCard__text"><strong>Clean Layout</strong> — Minimal UI that keeps your list
+							readable</p>
+					</article>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<footer class="footer" role="contentinfo">
+		<div class="container footer__inner">
+			<p class="footer__text">©️
+				<a class="footer__link" href="https://github.com/prashant-ahirwar" target="_blank" rel="noopener noreferrer">prashant-ahirwar</a> 2026
+				<span class="footer__sep" aria-hidden="true">|</span>
+				<span>made with 💟 by PraShant A.</span>
+			</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
